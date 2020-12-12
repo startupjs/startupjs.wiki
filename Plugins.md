@@ -57,3 +57,15 @@ bundler: {
   }
 }
 ```
+
+## Dependencies
+
+Startupjs plugins which are dependencies of other startupjs plugins gets parsed automatically. Module is considered to be a startupjs plugin if it has `startupjs.config.cjs` with at least the following configuration:
+
+```js
+module.exports = {
+  type: 'plugin'
+}
+```
+
+So if your module doesn't need to do any special startupjs configuration, but you depend on other startupjs plugins, you still have to create the minimal `startupjs.config.cjs`.
