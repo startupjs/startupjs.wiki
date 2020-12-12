@@ -6,6 +6,7 @@ In the library's root folder, create a `startupjs.config.cjs` file which should 
 
 ```js
 module.exports = {
+  type: 'plugin',
   bundler: {
     forceCompile: {
       web: true,
@@ -16,6 +17,12 @@ module.exports = {
 ```
 
 The available options are described below:
+
+## `type`
+
+`string` **REQUIRED**
+
+Type of library. Must be `plugin`
 
 ## `bundler`
 
