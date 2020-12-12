@@ -34,7 +34,7 @@ Specify whether the library should be force compiled on server and/or web:
 }
 ```
 
-You can also pass an array of strings with the library names instead of `true`, in this case all of the listed libraries are gonna be force compiled. Note that in this case you also need to specify the library's name too:
+You can also pass an array of strings with the library names instead of `true`, in this case all of the listed libraries are gonna be force compiled. Note that in this case you also need to specify the library's self name too:
 
 ```js
 {
