@@ -57,13 +57,3 @@ bundler: {
   }
 }
 ```
-
-## `dependencies`
-
-`string[]`
-
-If your startupjs plugin depends on other startupjs plugins which have to also be initialized (have theirs `startupjs.config.cjs`), you must define them in the `dependencies` array:
-
-```js
-dependencies: ['dep1-startupjs-plugin', 'dep2-startupjs-plugin']
-```
