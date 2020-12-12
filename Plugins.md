@@ -38,7 +38,7 @@ You can also pass an array of strings with the library names instead of `true`, 
 
 ```js
 {
-  web: ['@startupjs/test-lib', 'react-native-collapsible'],
-  server: true // this will compile only the library itself (`@startupjs/test-lib`) on server
+  web: ['my-startupjs-library', 'react-native-collapsible'],
+  server: true // this will compile only the library itself (`my-startupjs-library`) on server
 }
 ```
