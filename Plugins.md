@@ -49,3 +49,13 @@ You can also pass an array of strings with the library names instead of `true`, 
   server: true // this will compile only the library itself (`my-startupjs-library`) on server
 }
 ```
+
+## dependencies
+
+`string[]`
+
+If your startupjs plugin depends on other startupjs plugins which have to also be initialized (have theirs `startupjs.config.cjs`), you must define them in the `dependencies` array:
+
+```js
+dependencies: ['dep1-startupjs-plugin', 'dep2-startupjs-plugin']
+```
