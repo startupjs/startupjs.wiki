@@ -1,0 +1,44 @@
+# StartupJS Plugins
+
+A startupjs library might use StartupJS plugin API to simplify its integration into StartupJS projects.
+
+In the library's root folder, create a `startupjs.config.cjs` file which should export an object:
+
+```js
+module.exports = {
+  bundler: {
+    forceCompile: {
+      web: true,
+      server: true
+    }
+  }
+}
+```
+
+The available options are described below:
+
+## `bundler`
+
+Adjust the bundling and compiling process of startupjs project.
+
+### `bundler.forceCompile`
+
+`object`
+
+Specify whether the library should be force compiled on server and/or web:
+
+```js
+{
+  web: true,
+  server: true
+}
+```
+
+You can also pass an array of strings with the library names instead of `true`, in this case all of the listed libraries are gonna be force compiled. Note that in this case you also need to specify the library's name too:
+
+```js
+{
+  web: ['@startupjs/test-lib', 'react-native-collapsible'],
+  server: true // this will compile only the library itself (`@startupjs/test-lib`) on server
+}
+```
