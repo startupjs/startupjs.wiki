@@ -18,9 +18,9 @@ module.exports = {
 
 The available options are described below:
 
-## `type`
+## `type` **\*REQUIRED**
 
-`string` **REQUIRED**
+`string`
 
 Type of library. Must be `plugin`
 
