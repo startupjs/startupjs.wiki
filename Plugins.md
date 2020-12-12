@@ -35,9 +35,11 @@ Adjust the bundling and compiling process of startupjs project.
 Specify whether the library should be force compiled on server and/or web:
 
 ```js
-{
-  web: true,
-  server: true
+bundler: {
+  forceCompile: {
+    web: true,
+    server: true
+  }
 }
 ```
 
