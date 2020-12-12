@@ -50,7 +50,7 @@ You can also pass an array of strings with the library names instead of `true`, 
 }
 ```
 
-## dependencies
+## `dependencies`
 
 `string[]`
 
