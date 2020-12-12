@@ -46,9 +46,11 @@ bundler: {
 You can also pass an array of strings with the library names instead of `true`, in this case all of the listed libraries are gonna be force compiled. Note that in this case you also need to specify the library's self name too:
 
 ```js
-{
-  web: ['my-startupjs-library', 'react-native-collapsible'],
-  server: true // this will compile only the library itself (`my-startupjs-library`) on server
+bundler: {
+  forceCompile: {
+    web: ['my-startupjs-library', 'react-native-collapsible'],
+    server: true // this will compile only the library itself (`my-startupjs-library`) on server
+  }
 }
 ```
 
