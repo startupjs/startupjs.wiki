@@ -24,6 +24,10 @@ The available options are described below:
 
 Type of library. Must be `plugin`
 
+```js
+type: 'plugin'
+```
+
 ## `bundler`
 
 Adjust the bundling and compiling process of startupjs project.
