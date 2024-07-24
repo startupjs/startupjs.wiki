@@ -6,15 +6,18 @@
 
 1. Test all tasks in column `ǫᴀ: 🛖 Merged. Test Dev`
 
-1. If the task is done ✅**CORRECTLY**, move it further to `ǫᴀ: ✅ Ready for Prod` (this can be done by changing the task **Status** to `ǫᴀ: ✅ Ready for Prod` in the right sidebar within the task)
+1. If the task is done ✅**CORRECTLY**:
+   - move it further to `ǫᴀ: ✅ Ready for Prod` (this can be done by changing the task **Status** to `ǫᴀ: ✅ Ready for Prod` in the right sidebar within the task)
 
-1. If you found 🚫**MISTAKES** in the task, move the task to `ᴅᴇᴠ: ❤️ Changes requested` and follow instructions from the section below [What to do when a task fails testing](#what-to-do-when-a-task-fails-testing)
+1. If you found 🚫**MISTAKES** in the task:
+   - move the task to `ᴅᴇᴠ: ❤️ Changes requested` and follow instructions from the section below [What to do when a task fails testing](#what-to-do-when-a-task-fails-testing)
 
-1. After a sufficient number of tasks have been tested in dev, the team lead deploys them to production. It is preferable to do this when there are none (or almost none) of the tasks with the status `ǫᴀ: 🛖 Merged. Test Dev`, to avoid deploying tasks to production that haven't been tested in dev.
+1. After a sufficient number of tasks have been tested in **dev**, the team lead deploys them to **production**.
+   - It is preferable to do this when there are none (or almost none) of the tasks with the status `ǫᴀ: 🛖 Merged. Test Dev`, to avoid deploying tasks to production that haven't been tested in **dev**.
 
-1. After the deployment, the team lead changes the status of all tasks `ǫᴀ: ✅ Ready for Prod` and `ǫᴀ: 🛖 Merged. Test Dev` (if there are any) to the status `ǫᴀ: 🏠 Deployed. Test Prod`.
+1. After the deployment to **production**, the team lead changes the status of all tasks `ǫᴀ: ✅ Ready for Prod` and `ǫᴀ: 🛖 Merged. Test Dev` (if there are any) to the status `ǫᴀ: 🏠 Deployed. Test Prod`.
 
-    **NOTE:** Obviously, if a task was not tested in dev and went straight to prod, then testing it in dev does not make sense anymore, and it should be tested directly in prod.
+    **NOTE:** Obviously, if a task was not tested in **dev** and went straight to **production**, then testing it in dev does not make sense anymore, and it should be tested directly in **production**.
 
 1. Test all tasks in the column `ǫᴀ: 🏠 Deployed. Test Prod`
 
