@@ -29,7 +29,7 @@
 
 ## What to do when a task fails testing
 
-If errors are found during task testing, follow these steps:
+If you found mistakes during testing the task, follow these steps:
 
 1. **Edit the original task**
    - Open the original task
