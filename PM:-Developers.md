@@ -1,4 +1,4 @@
-# Developers:
+# Guidelines for Developers:
 
 ## When you want to add a new task:
 
