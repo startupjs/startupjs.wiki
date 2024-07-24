@@ -10,7 +10,7 @@
    - move it further to `ǫᴀ: ✅ Ready for Prod` (this can be done by changing the task **Status** to `ǫᴀ: ✅ Ready for Prod` in the right sidebar within the task)
 
 1. If you found 🚫**MISTAKES** in the task:
-   - move the task to `ᴅᴇᴠ: ❤️ Changes requested` and follow instructions from the section below [What to do when a task fails testing](#what-to-do-when-a-task-fails-testing)
+   - follow instructions from the section below [What to do when a task fails testing](#what-to-do-when-a-task-fails-testing)
 
 1. After a sufficient number of tasks have been tested in **dev**, the team lead deploys them to **production**.
    - It is preferable to do this when there are none (or almost none) of the tasks with the status `ǫᴀ: 🛖 Merged. Test Dev`, to avoid deploying tasks to production that haven't been tested in **dev**.
@@ -21,9 +21,11 @@
 
 1. Test all tasks in the column `ǫᴀ: 🏠 Deployed. Test Prod`
 
-1. If the task is working ✅**CORRECTLY**, move it to `✅ Done` (this can be done by changing the task **Status** to `✅ Done` in the right sidebar within the task)
+1. If the task is working ✅**CORRECTLY**:
+   - move it to `✅ Done` (this can be done by changing the task **Status** to `✅ Done` in the right sidebar within the task)
 
-1. If you found 🚫**MISTAKES** in the task, move the task to `ᴅᴇᴠ: ❤️ Changes requested` and follow instructions from the section below [What to do when a task fails testing](#what-to-do-when-a-task-fails-testing)
+1. If you found 🚫**MISTAKES** in the task:
+   - follow instructions from the section below [What to do when a task fails testing](#what-to-do-when-a-task-fails-testing)
 
 ## What to do when a task fails testing
 
