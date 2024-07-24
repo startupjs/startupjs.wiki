@@ -1,4 +1,11 @@
-> Project management automation and guidelines for github projects
+# StartupJS Project Management Guidelines through GitHub Projects
+
+Please make sure all developers, designers, team leads and project managers are strictly following their according guidelines:
+
+[guidelines for Team Leads and Project Managers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/teamLeads.md)
+[guidelines for Designers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/designers.md)
+[guidelines for Developers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/developers.md)
+[guidelines for QA](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/qa.md)
 
 ## Installation
 
@@ -28,9 +35,7 @@ npx startupjs init-pm
 The whole process of development and how to use the helper scripts is described
 in separate guidelines files.
 Please make sure all developers, designers, team leads and project managers are strictly
-following their according guidelines:
-
-[**StartupJS Project Management Guidelines**](./guidelines.md)
+following their according guidelines.
 
 ## Usage NOT in a StartupJS project
 
@@ -58,6 +63,4 @@ to have rights to create a new GitHub project.
 The whole process of development and how to use the helper scripts is described
 in separate guidelines files.
 Please make sure all developers, designers, team leads and project managers are strictly
-following their according guidelines:
-
-[**StartupJS Project Management Guidelines**](./guidelines.md)
+following their according guidelines.
