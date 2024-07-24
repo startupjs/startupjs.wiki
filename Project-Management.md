@@ -2,10 +2,10 @@
 
 Please make sure all developers, designers, team leads and project managers are strictly following their according guidelines:
 
-[guidelines for Team Leads and Project Managers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/teamLeads.md)
-[guidelines for Designers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/designers.md)
-[guidelines for Developers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/developers.md)
-[guidelines for QA](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/qa.md)
+- [guidelines for Team Leads and Project Managers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/teamLeads.md)
+- [guidelines for Designers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/designers.md)
+- [guidelines for Developers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/developers.md)
+- [guidelines for QA](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/qa.md)
 
 ## Installation
 
