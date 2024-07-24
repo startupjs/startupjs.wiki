@@ -9,7 +9,7 @@ Please make sure all developers, designers, team leads and project managers are 
 - [guidelines for Developers](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/developers.md)
 - [guidelines for QA](https://github.com/startupjs/startupjs/blob/master/packages/pm/guidelines_en/qa.md)
 
-## Installation
+### Installation
 
 > This is meant to be used to manage a startupjs project.
 > 
@@ -39,7 +39,7 @@ in separate guidelines files.
 Please make sure all developers, designers, team leads and project managers are strictly
 following their according guidelines.
 
-## Usage NOT in a StartupJS project
+### Usage NOT in a StartupJS project
 
 1. You have to have the repo on github
 1. Install the module with scripts:
