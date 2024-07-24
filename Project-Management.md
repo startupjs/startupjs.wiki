@@ -1,6 +1,6 @@
 > StartupJS Project Management Guidelines through GitHub Projects
 
-Please make sure all developers, designers, team leads and project managers are strictly following their according guidelines:
+Please make sure all developers, designers, QAs, team leads and project managers are strictly following their according guidelines:
 
 # Guidelines
 
