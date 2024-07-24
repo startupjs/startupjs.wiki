@@ -1,1 +1,10 @@
-Welcome to the startupjs wiki!
+> StartupJS Project Management Guidelines through GitHub Projects
+
+Please make sure all developers, designers, team leads and project managers are strictly following their according guidelines:
+
+# Guidelines
+
+- [guidelines for Team Leads and Project Managers](https://github.com/startupjs/startupjs/wiki/PM:-Team-Leads)
+- [guidelines for Designers (UX)](https://github.com/startupjs/startupjs/wiki/PM:-Designers-(UX))
+- [guidelines for Developers](https://github.com/startupjs/startupjs/wiki/PM:-Developers)
+- [guidelines for QA](https://github.com/startupjs/startupjs/wiki/PM:-QA)
