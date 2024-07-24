@@ -59,4 +59,4 @@ If you found mistakes during testing the task, follow these steps:
 
 7. Wait until the developer completes all bug-related subtasks
 
-8. When all subtasks (with bugs) have been completed and tested in dev, move the original task to the `✅ Done` column (this can be done by changing the task **Status** to `✅ Done` in the right sidebar within the task)
+8. When all subtasks (with bugs) have been completed and tested in dev, move the original task to the `ǫᴀ: ✅ Ready for Prod` column (this can be done by changing the task **Status** to `ǫᴀ: ✅ Ready for Prod` in the right sidebar within the task)
